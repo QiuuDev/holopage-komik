@@ -15,7 +15,8 @@
             <h3 class="footer-heading">DEV CONTACT</h3>
             <p style="color: #888; margin-bottom: 10px;">Ingin request fitur atau lapor bug?</p>
             
-            <a href="https://wa.me/6285964403427?text=Halo%20Admin%20HoloPage,%20saya%20ingin%20bertanya..." target="_blank" class="btn-whatsapp">
+            <?php $devWa = getenv('DEVELOPER_WHATSAPP') ?: 'ISI_NOMOR_WHATSAPP_ANDA_DISINI'; ?>
+            <a href="https://wa.me/<?php echo htmlspecialchars($devWa, ENT_QUOTES, 'UTF-8'); ?>?text=Halo%20Admin%20HoloPage,%20saya%20ingin%20bertanya..." target="_blank" class="btn-whatsapp">
                 <i class="fab fa-whatsapp"></i> Chat Developer
             </a>
             
